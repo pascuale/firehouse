@@ -1,0 +1,171 @@
+<form>
+  <div class="mb-3 row">
+    <label
+      for="table-complete-search"
+      class="col-xs-3 col-sm-auto col-form-label"
+      >Search:</label
+    >
+    <div class="col-xs-3 col-sm-auto">
+      <input
+        id="table-complete-search"
+        type="text"
+        class="form-control"
+        name="searchTerm"
+        [(ngModel)]="service.searchTerm"
+      />
+    </div>
+    <div class="col-xs-3 col-sm-auto rec-count">
+      Count {{ service.housesLength }}
+    </div>
+    <div
+      role="radio-group"
+      class="col-xs-3 col-sm-auto d-flex w-50 radio-padding"
+    >
+      <label class="radio-inline">
+        <input
+          type="radio"
+          id="Startswith"
+          name="searchType"
+          [value]="houseSearchType.All"
+          [(ngModel)]="service.searchType"
+        />
+        All
+      </label>
+      <label class="radio-inline radio-label-padding">
+        <input
+          type="radio"
+          id="Contains"
+          name="searchType"
+          [value]="houseSearchType.ForSale"
+          [(ngModel)]="service.searchType"
+        />
+        Sale
+      </label>
+      <label class="radio-inline radio-label-padding">
+        <input
+          type="radio"
+          id="searchByNdc"
+          name="searchType"
+          [value]="houseSearchType.Quick"
+          [(ngModel)]="service.searchType"
+        />
+        Quick
+      </label>
+      <label class="radio-inline radio-label-padding">
+        <input
+          type="radio"
+          id="searchByNdc"
+          name="searchType"
+          [value]="houseSearchType.Sold"
+          [(ngModel)]="service.searchType"
+        />
+        Sold
+      </label>
+    </div>
+
+    @if (service.loading$ | async) {
+    <span class="col col-form-label">Loading...</span>
+    }
+  </div>
+
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col"></th>
+        <th scope="col"></th>
+        <th scope="col"></th>
+        <th scope="col" sortable="streetNumber" (sort)="onSort($event)">
+          House
+        </th>
+        <th scope="col" sortable="streetName" (sort)="onSort($event)">
+          Street
+        </th>
+        <th scope="col" sortable="ownerName" (sort)="onSort($event)">Owner</th>
+        <th scope="col" sortable="lot" (sort)="onSort($event)">Lot</th>
+        <th scope="col" sortable="salePrice" (sort)="onSort($event)">
+          Sale Price
+        </th>
+        <th scope="col" sortable="saleDate" (sort)="onSort($event)">
+          Sale Date
+        </th>
+        <th scope="col" sortable="originalSalePrice" (sort)="onSort($event)">
+          Original Sale Price
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (house of houses$ | async; track house.houseId) {
+      <tr>
+        <td>
+          <fa-icon *ngIf="house.isForSale === '1'" [icon]="faHouse"></fa-icon>
+        </td>
+        <td>
+          <fa-icon *ngIf="house.isSold === '1'" [icon]="faHouseLock"></fa-icon>
+        </td>
+        <td>
+          <fa-icon
+            *ngIf="house.isQuickMoveIn === '1'"
+            [icon]="faTruckFast"
+          ></fa-icon>
+        </td>
+        <td>
+          <button class="papa-button" (click)="openPapa(house)">
+            <ngb-highlight
+              [result]="house.streetNumber"
+              [term]="service.searchTerm"
+            />
+          </button>
+        </td>
+        <td>
+          <button class="papa-button" (click)="zill(house)">
+            <ngb-highlight
+              [result]="house.streetName"
+              [term]="service.searchTerm"
+            />
+          </button>
+        </td>
+        <td>
+          <ngb-highlight
+            [result]="house.ownerName"
+            [term]="service.searchTerm"
+          />
+        </td>
+        <td>
+          <ngb-highlight [result]="house.lot" [term]="service.searchTerm" />
+        </td>
+        <td>
+          {{ house.salePrice === 'NULL' ? '' : ('$' + (house.salePrice | number:'1.0-0')) }}
+        </td>
+        <td>{{ house.saleDate === 'NULL' ? '' : house.saleDate }}</td>
+        <td>
+          {{ house.originalSalePrice === 'NULL' ? '' : ('$' + (house.originalSalePrice | number:'1.0-0')) }}
+        </td>
+      </tr>
+      } @empty {
+      <tr>
+        <td colspan="10" style="text-align: center">No houses found</td>
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  <div class="d-flex justify-content-between p-2">
+    <ngb-pagination
+      [collectionSize]="(total$ | async)!"
+      [(page)]="service.page"
+      [pageSize]="service.pageSize"
+    >
+    </ngb-pagination>
+
+    <select
+      class="form-select"
+      style="width: auto"
+      name="pageSize"
+      [(ngModel)]="service.pageSize"
+    >
+      <option [ngValue]="2">2 items per page</option>
+      <option [ngValue]="4">4 items per page</option>
+      <option [ngValue]="6">6 items per page</option>
+    </select>
+  </div>
+</form>

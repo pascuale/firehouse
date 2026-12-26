@@ -1,0 +1,568 @@
+<!DOCTYPE html><html lang="en" data-beasties-container><head>
+  <meta charset="utf-8">
+  <title>Regency</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style type="text/css" id="fa-auto-css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Pro";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Pro";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-regular: normal 400 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-light: normal 300 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-thin: normal 100 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-duotone-solid: normal 900 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-regular: normal 400 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-light: normal 300 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-thin: normal 100 1em/1 "Font Awesome 6 Sharp Duotone";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-counter-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(-1 * var(--fa-li-width, 2em));
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  animation-name: fa-beat;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  animation-name: fa-bounce;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  animation-name: fa-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-beat-fade {
+  animation-name: fa-beat-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-flip {
+  animation-name: fa-flip;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-shake {
+  animation-name: fa-shake;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin {
+  animation-name: fa-spin;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 2s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, linear);
+}
+
+.fa-spin-reverse {
+  --fa-animation-direction: reverse;
+}
+
+.fa-pulse,
+.fa-spin-pulse {
+  animation-name: fa-spin;
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, steps(8));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fa-beat,
+.fa-bounce,
+.fa-fade,
+.fa-beat-fade,
+.fa-flip,
+.fa-pulse,
+.fa-shake,
+.fa-spin,
+.fa-spin-pulse {
+    animation-delay: -1ms;
+    animation-duration: 1ms;
+    animation-iteration-count: 1;
+    transition-delay: 0s;
+    transition-duration: 0s;
+  }
+}
+@keyframes fa-beat {
+  0%, 90% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(var(--fa-beat-scale, 1.25));
+  }
+}
+@keyframes fa-bounce {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);
+  }
+  30% {
+    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));
+  }
+  50% {
+    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);
+  }
+  57% {
+    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+  }
+  64% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+@keyframes fa-fade {
+  50% {
+    opacity: var(--fa-fade-opacity, 0.4);
+  }
+}
+@keyframes fa-beat-fade {
+  0%, 100% {
+    opacity: var(--fa-beat-fade-opacity, 0.4);
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(var(--fa-beat-fade-scale, 1.125));
+  }
+}
+@keyframes fa-flip {
+  50% {
+    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+  }
+}
+@keyframes fa-shake {
+  0% {
+    transform: rotate(-15deg);
+  }
+  4% {
+    transform: rotate(15deg);
+  }
+  8%, 24% {
+    transform: rotate(-18deg);
+  }
+  12%, 28% {
+    transform: rotate(18deg);
+  }
+  16% {
+    transform: rotate(-22deg);
+  }
+  20% {
+    transform: rotate(22deg);
+  }
+  32% {
+    transform: rotate(-12deg);
+  }
+  36% {
+    transform: rotate(12deg);
+  }
+  40%, 100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes fa-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.fa-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.fa-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.fa-rotate-270 {
+  transform: rotate(270deg);
+}
+
+.fa-flip-horizontal {
+  transform: scale(-1, 1);
+}
+
+.fa-flip-vertical {
+  transform: scale(1, -1);
+}
+
+.fa-flip-both,
+.fa-flip-horizontal.fa-flip-vertical {
+  transform: scale(-1, -1);
+}
+
+.fa-rotate-by {
+  transform: rotate(var(--fa-rotate-angle, 0));
+}
+
+.fa-stack {
+  display: inline-block;
+  vertical-align: middle;
+  height: 2em;
+  position: relative;
+  width: 2.5em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: var(--fa-stack-z-index, auto);
+}
+
+.svg-inline--fa.fa-stack-1x {
+  height: 1em;
+  width: 1.25em;
+}
+.svg-inline--fa.fa-stack-2x {
+  height: 2em;
+  width: 2.5em;
+}
+
+.fa-inverse {
+  color: var(--fa-inverse, #fff);
+}
+
+.sr-only,
+.fa-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:not(:focus),
+.fa-sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.svg-inline--fa .fa-primary {
+  fill: var(--fa-primary-color, currentColor);
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa .fa-secondary {
+  fill: var(--fa-secondary-color, currentColor);
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-primary {
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-secondary {
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa mask .fa-primary,
+.svg-inline--fa mask .fa-secondary {
+  fill: black;
+}</style><link rel="icon" type="image/x-icon" href="favicon.ico">
+<style>:root{--bs-blue:#0d6efd;--bs-indigo:#6610f2;--bs-purple:#6f42c1;--bs-pink:#d63384;--bs-red:#dc3545;--bs-orange:#fd7e14;--bs-yellow:#ffc107;--bs-green:#198754;--bs-teal:#20c997;--bs-cyan:#0dcaf0;--bs-black:#000;--bs-white:#fff;--bs-gray:#6c757d;--bs-gray-dark:#343a40;--bs-gray-100:#f8f9fa;--bs-gray-200:#e9ecef;--bs-gray-300:#dee2e6;--bs-gray-400:#ced4da;--bs-gray-500:#adb5bd;--bs-gray-600:#6c757d;--bs-gray-700:#495057;--bs-gray-800:#343a40;--bs-gray-900:#212529;--bs-primary:#0d6efd;--bs-secondary:#6c757d;--bs-success:#198754;--bs-info:#0dcaf0;--bs-warning:#ffc107;--bs-danger:#dc3545;--bs-light:#f8f9fa;--bs-dark:#212529;--bs-primary-rgb:13,110,253;--bs-secondary-rgb:108,117,125;--bs-success-rgb:25,135,84;--bs-info-rgb:13,202,240;--bs-warning-rgb:255,193,7;--bs-danger-rgb:220,53,69;--bs-light-rgb:248,249,250;--bs-dark-rgb:33,37,41;--bs-primary-text-emphasis:#052c65;--bs-secondary-text-emphasis:#2b2f32;--bs-success-text-emphasis:#0a3622;--bs-info-text-emphasis:#055160;--bs-warning-text-emphasis:#664d03;--bs-danger-text-emphasis:#58151c;--bs-light-text-emphasis:#495057;--bs-dark-text-emphasis:#495057;--bs-primary-bg-subtle:#cfe2ff;--bs-secondary-bg-subtle:#e2e3e5;--bs-success-bg-subtle:#d1e7dd;--bs-info-bg-subtle:#cff4fc;--bs-warning-bg-subtle:#fff3cd;--bs-danger-bg-subtle:#f8d7da;--bs-light-bg-subtle:#fcfcfd;--bs-dark-bg-subtle:#ced4da;--bs-primary-border-subtle:#9ec5fe;--bs-secondary-border-subtle:#c4c8cb;--bs-success-border-subtle:#a3cfbb;--bs-info-border-subtle:#9eeaf9;--bs-warning-border-subtle:#ffe69c;--bs-danger-border-subtle:#f1aeb5;--bs-light-border-subtle:#e9ecef;--bs-dark-border-subtle:#adb5bd;--bs-white-rgb:255,255,255;--bs-black-rgb:0,0,0;--bs-font-sans-serif:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";--bs-font-monospace:SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--bs-gradient:linear-gradient(180deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, 0));--bs-body-font-family:var(--bs-font-sans-serif);--bs-body-font-size:1rem;--bs-body-font-weight:400;--bs-body-line-height:1.5;--bs-body-color:#212529;--bs-body-color-rgb:33,37,41;--bs-body-bg:#fff;--bs-body-bg-rgb:255,255,255;--bs-emphasis-color:#000;--bs-emphasis-color-rgb:0,0,0;--bs-secondary-color:rgba(33, 37, 41, .75);--bs-secondary-color-rgb:33,37,41;--bs-secondary-bg:#e9ecef;--bs-secondary-bg-rgb:233,236,239;--bs-tertiary-color:rgba(33, 37, 41, .5);--bs-tertiary-color-rgb:33,37,41;--bs-tertiary-bg:#f8f9fa;--bs-tertiary-bg-rgb:248,249,250;--bs-heading-color:inherit;--bs-link-color:#0d6efd;--bs-link-color-rgb:13,110,253;--bs-link-decoration:underline;--bs-link-hover-color:#0a58ca;--bs-link-hover-color-rgb:10,88,202;--bs-code-color:#d63384;--bs-highlight-color:#212529;--bs-highlight-bg:#fff3cd;--bs-border-width:1px;--bs-border-style:solid;--bs-border-color:#dee2e6;--bs-border-color-translucent:rgba(0, 0, 0, .175);--bs-border-radius:.375rem;--bs-border-radius-sm:.25rem;--bs-border-radius-lg:.5rem;--bs-border-radius-xl:1rem;--bs-border-radius-xxl:2rem;--bs-border-radius-2xl:var(--bs-border-radius-xxl);--bs-border-radius-pill:50rem;--bs-box-shadow:0 .5rem 1rem rgba(0, 0, 0, .15);--bs-box-shadow-sm:0 .125rem .25rem rgba(0, 0, 0, .075);--bs-box-shadow-lg:0 1rem 3rem rgba(0, 0, 0, .175);--bs-box-shadow-inset:inset 0 1px 2px rgba(0, 0, 0, .075);--bs-focus-ring-width:.25rem;--bs-focus-ring-opacity:.25;--bs-focus-ring-color:rgba(13, 110, 253, .25);--bs-form-valid-color:#198754;--bs-form-valid-border-color:#198754;--bs-form-invalid-color:#dc3545;--bs-form-invalid-border-color:#dc3545}*,:after,:before{box-sizing:border-box}@media (prefers-reduced-motion:no-preference){:root{scroll-behavior:smooth}}body{margin:0;font-family:var(--bs-body-font-family);font-size:var(--bs-body-font-size);font-weight:var(--bs-body-font-weight);line-height:var(--bs-body-line-height);color:var(--bs-body-color);text-align:var(--bs-body-text-align);background-color:var(--bs-body-bg);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}ul{padding-left:2rem}ul{margin-top:0;margin-bottom:1rem}a{color:rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1));text-decoration:underline}a:hover{--bs-link-color-rgb:var(--bs-link-hover-color-rgb)}a:not([href]):not([class]),a:not([href]):not([class]):hover{color:inherit;text-decoration:none}img,svg{vertical-align:middle}table{caption-side:bottom;border-collapse:collapse}th{text-align:inherit;text-align:-webkit-match-parent}tbody,td,th,thead,tr{border-color:inherit;border-style:solid;border-width:0}label{display:inline-block}button{border-radius:0}button:focus:not(:focus-visible){outline:0}button,input,select{margin:0;font-family:inherit;font-size:inherit;line-height:inherit}button,select{text-transform:none}select{word-wrap:normal}select:disabled{opacity:1}button{-webkit-appearance:button}button:not(:disabled){cursor:pointer}:root{--bs-breakpoint-xs:0;--bs-breakpoint-sm:576px;--bs-breakpoint-md:768px;--bs-breakpoint-lg:992px;--bs-breakpoint-xl:1200px;--bs-breakpoint-xxl:1400px}.row{--bs-gutter-x:1.5rem;--bs-gutter-y:0;display:flex;flex-wrap:wrap;margin-top:calc(-1 * var(--bs-gutter-y));margin-right:calc(-.5 * var(--bs-gutter-x));margin-left:calc(-.5 * var(--bs-gutter-x))}.row>*{flex-shrink:0;width:100%;max-width:100%;padding-right:calc(var(--bs-gutter-x) * .5);padding-left:calc(var(--bs-gutter-x) * .5);margin-top:var(--bs-gutter-y)}@media (min-width:576px){.col-sm-auto{flex:0 0 auto;width:auto}}.table{--bs-table-color-type:initial;--bs-table-bg-type:initial;--bs-table-color-state:initial;--bs-table-bg-state:initial;--bs-table-color:var(--bs-emphasis-color);--bs-table-bg:var(--bs-body-bg);--bs-table-border-color:var(--bs-border-color);--bs-table-accent-bg:transparent;--bs-table-striped-color:var(--bs-emphasis-color);--bs-table-striped-bg:rgba(var(--bs-emphasis-color-rgb), .05);--bs-table-active-color:var(--bs-emphasis-color);--bs-table-active-bg:rgba(var(--bs-emphasis-color-rgb), .1);--bs-table-hover-color:var(--bs-emphasis-color);--bs-table-hover-bg:rgba(var(--bs-emphasis-color-rgb), .075);width:100%;margin-bottom:1rem;vertical-align:top;border-color:var(--bs-table-border-color)}.table>:not(caption)>*>*{padding:.5rem;color:var(--bs-table-color-state,var(--bs-table-color-type,var(--bs-table-color)));background-color:var(--bs-table-bg);border-bottom-width:var(--bs-border-width);box-shadow:inset 0 0 0 9999px var(--bs-table-bg-state,var(--bs-table-bg-type,var(--bs-table-accent-bg)))}.table>tbody{vertical-align:inherit}.table>thead{vertical-align:bottom}.table-striped>tbody>tr:nth-of-type(odd)>*{--bs-table-color-type:var(--bs-table-striped-color);--bs-table-bg-type:var(--bs-table-striped-bg)}.col-form-label{padding-top:calc(.375rem + var(--bs-border-width));padding-bottom:calc(.375rem + var(--bs-border-width));margin-bottom:0;font-size:inherit;line-height:1.5}.form-control{display:block;width:100%;padding:.375rem .75rem;font-size:1rem;font-weight:400;line-height:1.5;color:var(--bs-body-color);-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:var(--bs-body-bg);background-clip:padding-box;border:var(--bs-border-width) solid var(--bs-border-color);border-radius:var(--bs-border-radius);transition:border-color .15s ease-in-out,box-shadow .15s ease-in-out}@media (prefers-reduced-motion:reduce){.form-control{transition:none}}.form-control:focus{color:var(--bs-body-color);background-color:var(--bs-body-bg);border-color:#86b7fe;outline:0;box-shadow:0 0 0 .25rem #0d6efd40}.form-control::-webkit-date-and-time-value{min-width:85px;height:1.5em;margin:0}.form-control::-webkit-datetime-edit{display:block;padding:0}.form-control::placeholder{color:var(--bs-secondary-color);opacity:1}.form-control:disabled{background-color:var(--bs-secondary-bg);opacity:1}.form-control::-webkit-file-upload-button{padding:.375rem .75rem;margin:-.375rem -.75rem;-webkit-margin-end:.75rem;margin-inline-end:.75rem;color:var(--bs-body-color);background-color:var(--bs-tertiary-bg);pointer-events:none;border-color:inherit;border-style:solid;border-width:0;border-inline-end-width:var(--bs-border-width);border-radius:0;-webkit-transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}.form-control::file-selector-button{padding:.375rem .75rem;margin:-.375rem -.75rem;-webkit-margin-end:.75rem;margin-inline-end:.75rem;color:var(--bs-body-color);background-color:var(--bs-tertiary-bg);pointer-events:none;border-color:inherit;border-style:solid;border-width:0;border-inline-end-width:var(--bs-border-width);border-radius:0;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}@media (prefers-reduced-motion:reduce){.form-control::-webkit-file-upload-button{-webkit-transition:none;transition:none}.form-control::file-selector-button{transition:none}}.form-control:hover:not(:disabled):not([readonly])::-webkit-file-upload-button{background-color:var(--bs-secondary-bg)}.form-control:hover:not(:disabled):not([readonly])::file-selector-button{background-color:var(--bs-secondary-bg)}.form-select{--bs-form-select-bg-img:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");display:block;width:100%;padding:.375rem 2.25rem .375rem .75rem;font-size:1rem;font-weight:400;line-height:1.5;color:var(--bs-body-color);-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:var(--bs-body-bg);background-image:var(--bs-form-select-bg-img),var(--bs-form-select-bg-icon,none);background-repeat:no-repeat;background-position:right .75rem center;background-size:16px 12px;border:var(--bs-border-width) solid var(--bs-border-color);border-radius:var(--bs-border-radius);transition:border-color .15s ease-in-out,box-shadow .15s ease-in-out}@media (prefers-reduced-motion:reduce){.form-select{transition:none}}.form-select:focus{border-color:#86b7fe;outline:0;box-shadow:0 0 0 .25rem #0d6efd40}.form-select:disabled{background-color:var(--bs-secondary-bg)}.form-select:-moz-focusring{color:transparent;text-shadow:0 0 0 var(--bs-body-color)}.pagination{--bs-pagination-padding-x:.75rem;--bs-pagination-padding-y:.375rem;--bs-pagination-font-size:1rem;--bs-pagination-color:var(--bs-link-color);--bs-pagination-bg:var(--bs-body-bg);--bs-pagination-border-width:var(--bs-border-width);--bs-pagination-border-color:var(--bs-border-color);--bs-pagination-border-radius:var(--bs-border-radius);--bs-pagination-hover-color:var(--bs-link-hover-color);--bs-pagination-hover-bg:var(--bs-tertiary-bg);--bs-pagination-hover-border-color:var(--bs-border-color);--bs-pagination-focus-color:var(--bs-link-hover-color);--bs-pagination-focus-bg:var(--bs-secondary-bg);--bs-pagination-focus-box-shadow:0 0 0 .25rem rgba(13, 110, 253, .25);--bs-pagination-active-color:#fff;--bs-pagination-active-bg:#0d6efd;--bs-pagination-active-border-color:#0d6efd;--bs-pagination-disabled-color:var(--bs-secondary-color);--bs-pagination-disabled-bg:var(--bs-secondary-bg);--bs-pagination-disabled-border-color:var(--bs-border-color);display:flex;padding-left:0;list-style:none}.page-link{position:relative;display:block;padding:var(--bs-pagination-padding-y) var(--bs-pagination-padding-x);font-size:var(--bs-pagination-font-size);color:var(--bs-pagination-color);text-decoration:none;background-color:var(--bs-pagination-bg);border:var(--bs-pagination-border-width) solid var(--bs-pagination-border-color);transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}@media (prefers-reduced-motion:reduce){.page-link{transition:none}}.page-link:hover{z-index:2;color:var(--bs-pagination-hover-color);background-color:var(--bs-pagination-hover-bg);border-color:var(--bs-pagination-hover-border-color)}.page-link:focus{z-index:3;color:var(--bs-pagination-focus-color);background-color:var(--bs-pagination-focus-bg);outline:0;box-shadow:var(--bs-pagination-focus-box-shadow)}.active>.page-link{z-index:3;color:var(--bs-pagination-active-color);background-color:var(--bs-pagination-active-bg);border-color:var(--bs-pagination-active-border-color)}.disabled>.page-link{color:var(--bs-pagination-disabled-color);pointer-events:none;background-color:var(--bs-pagination-disabled-bg);border-color:var(--bs-pagination-disabled-border-color)}.page-item:not(:first-child) .page-link{margin-left:calc(-1 * var(--bs-border-width))}.page-item:first-child .page-link{border-top-left-radius:var(--bs-pagination-border-radius);border-bottom-left-radius:var(--bs-pagination-border-radius)}.page-item:last-child .page-link{border-top-right-radius:var(--bs-pagination-border-radius);border-bottom-right-radius:var(--bs-pagination-border-radius)}:root{--bs-btn-close-filter: }:root{--bs-carousel-indicator-active-bg:#fff;--bs-carousel-caption-color:#fff;--bs-carousel-control-icon-filter: }.d-flex{display:flex!important}.w-50{width:50%!important}.justify-content-between{justify-content:space-between!important}.mb-3{margin-bottom:1rem!important}.p-2{padding:.5rem!important}
+</style><link rel="stylesheet" href="styles-BVJQD57C.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles-BVJQD57C.css"></noscript><style ng-app-id="ng">.link-bar[_ngcontent-ng-c141040781]{margin:auto;width:25%;padding:10px}</style><style ng-app-id="ng">.papa-button[_ngcontent-ng-c3771903909]{border:none}.table-striped[_ngcontent-ng-c3771903909] > tbody[_ngcontent-ng-c3771903909] > tr[_ngcontent-ng-c3771903909]:nth-child(odd) > td[_ngcontent-ng-c3771903909] > button[_ngcontent-ng-c3771903909]{background-color:#e9ecef}.table-striped[_ngcontent-ng-c3771903909] > tbody[_ngcontent-ng-c3771903909] > tr[_ngcontent-ng-c3771903909]:nth-child(2n) > td[_ngcontent-ng-c3771903909] > button[_ngcontent-ng-c3771903909]{background-color:#fff}.rec-count[_ngcontent-ng-c3771903909]{padding-top:.35rem!important}.radio-label-padding[_ngcontent-ng-c3771903909]{padding-left:6px}.radio-padding[_ngcontent-ng-c3771903909]{padding-top:6px}</style><style ng-app-id="ng">.ngb-highlight{font-weight:700}
+</style></head>
+<body><!--nghm--><script type="text/javascript" id="ng-event-dispatch-contract">(()=>{function p(t,n,r,o,e,i,f,m){return{eventType:t,event:n,targetElement:r,eic:o,timeStamp:e,eia:i,eirp:f,eiack:m}}function u(t){let n=[],r=e=>{n.push(e)};return{c:t,q:n,et:[],etc:[],d:r,h:e=>{r(p(e.type,e,e.target,t,Date.now()))}}}function s(t,n,r){for(let o=0;o<n.length;o++){let e=n[o];(r?t.etc:t.et).push(e),t.c.addEventListener(e,t.h,r)}}function c(t,n,r,o,e=window){let i=u(t);e._ejsas||(e._ejsas={}),e._ejsas[n]=i,s(i,r),s(i,o,!0)}window.__jsaction_bootstrap=c;})();
+</script><script>window.__jsaction_bootstrap(document.body,"ng",["submit","input","compositionstart","compositionend","change","click"],["blur"]);</script>
+  <app-root ng-version="19.2.10" ngh="0" ng-server-context="ssg"><app-links-component _nghost-ng-c141040781 ngh="0"><div _ngcontent-ng-c141040781 class="link-bar"><a _ngcontent-ng-c141040781 href="https://regencyatavenirhoa.com" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/regency.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&amp;directionType=Initial&amp;searchNameOrder=REGENCYATAVENIRNEIGHBORHOODASS%20N190000075561&amp;aggregateId=domnp-n19000007556-36c87ef7-3ddc-4497-afb3-3f7f5d8065a8&amp;searchTerm=REGENCY%20AT%20AVENIR%20NEIGHBORHOOD%20ASSOCIATION%2C%20INC.&amp;listNameOrder=REGENCYATAVENIRNEIGHBORHOODASS%20N190000075561" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/sb.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://appsgp.mypalmbeachclerk.com/eCaseView/search.aspx" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/court.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://palmbeachgardensfl-energovweb.tylerhost.net/apps/SelfService#/search" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/city.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://regencyatavenir.com" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/toll.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="../../assets/images/site.png" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/sitethumb.png" width="30" height="30"></a></div></app-links-component><app-house-component _nghost-ng-c3771903909 ngh="2"><form _ngcontent-ng-c3771903909 novalidate class="ng-untouched ng-pristine ng-valid" jsaction="submit:;"><div _ngcontent-ng-c3771903909 class="mb-3 row"><label _ngcontent-ng-c3771903909 for="table-complete-search" class="col-xs-3 col-sm-auto col-form-label">Search:</label><div _ngcontent-ng-c3771903909 class="col-xs-3 col-sm-auto"><input _ngcontent-ng-c3771903909 id="table-complete-search" type="text" name="searchTerm" class="form-control ng-untouched ng-pristine ng-valid" value jsaction="input:;blur:;compositionstart:;compositionend:;"></div><div _ngcontent-ng-c3771903909 class="col-xs-3 col-sm-auto rec-count"> Count 449 </div><div _ngcontent-ng-c3771903909 role="radio-group" class="col-xs-3 col-sm-auto d-flex w-50 radio-padding"><label _ngcontent-ng-c3771903909 class="radio-inline"><input _ngcontent-ng-c3771903909 type="radio" id="Startswith" name="searchType" class="ng-untouched ng-pristine ng-valid" checked jsaction="input:;blur:;compositionstart:;compositionend:;change:;"> All </label><label _ngcontent-ng-c3771903909 class="radio-inline radio-label-padding"><input _ngcontent-ng-c3771903909 type="radio" id="Contains" name="searchType" class="ng-untouched ng-pristine ng-valid" jsaction="input:;blur:;compositionstart:;compositionend:;change:;"> Sale </label><label _ngcontent-ng-c3771903909 class="radio-inline radio-label-padding"><input _ngcontent-ng-c3771903909 type="radio" id="searchByNdc" name="searchType" class="ng-untouched ng-pristine ng-valid" jsaction="input:;blur:;compositionstart:;compositionend:;change:;"> Quick </label><label _ngcontent-ng-c3771903909 class="radio-inline radio-label-padding"><input _ngcontent-ng-c3771903909 type="radio" id="searchByNdc" name="searchType" class="ng-untouched ng-pristine ng-valid" jsaction="input:;blur:;compositionstart:;compositionend:;change:;"> Sold </label></div><!----></div><table _ngcontent-ng-c3771903909 class="table table-striped"><thead _ngcontent-ng-c3771903909><tr _ngcontent-ng-c3771903909><th _ngcontent-ng-c3771903909 scope="col"></th><th _ngcontent-ng-c3771903909 scope="col"></th><th _ngcontent-ng-c3771903909 scope="col"></th><th _ngcontent-ng-c3771903909 scope="col" sortable="streetNumber" class jsaction="click:;"> House </th><th _ngcontent-ng-c3771903909 scope="col" sortable="streetName" class jsaction="click:;"> Street </th><th _ngcontent-ng-c3771903909 scope="col" sortable="ownerName" class jsaction="click:;">Owner</th><th _ngcontent-ng-c3771903909 scope="col" sortable="lot" class jsaction="click:;">Lot</th><th _ngcontent-ng-c3771903909 scope="col" sortable="salePrice" class jsaction="click:;"> Sale Price </th><th _ngcontent-ng-c3771903909 scope="col" sortable="saleDate" class jsaction="click:;"> Sale Date </th><th _ngcontent-ng-c3771903909 scope="col" sortable="originalSalePrice" class jsaction="click:;"> Original Sale Price </th></tr></thead><tbody _ngcontent-ng-c3771903909><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10001<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->SEAGRASS<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->BUTTERWORTH ROBERT &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->375<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $1,208,614 </td><td _ngcontent-ng-c3771903909>4/11/24</td><td _ngcontent-ng-c3771903909> $1,208,614 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10002<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->TIMBER CREEK<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->KALICK GLENN &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->302<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $1,082,493 </td><td _ngcontent-ng-c3771903909>12/20/23</td><td _ngcontent-ng-c3771903909> $1,082,493 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10003<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->REGENCY<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->CLEMENTI GAETANO &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->26<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $902,108 </td><td _ngcontent-ng-c3771903909>6/30/23</td><td _ngcontent-ng-c3771903909> $902,108 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><fa-icon _ngcontent-ng-c3771903909 class="ng-fa-icon" ngh="0"><svg role="img" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="house-lock" class="svg-inline--fa fa-house-lock" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path fill="currentColor" d="M384 480c0 11.7 3.1 22.6 8.6 32l-.6 0c-22.1 0-40-17.9-40-40l0-24 0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32l0 64 0 24c0 22.1-17.9 40-40 40l-24 0-31.9 0c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2l-16 0c-22.1 0-40-17.9-40-40l0-112c0-.9 0-1.9 .1-2.8l0-69.7-32 0c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L490.7 166.3C447.2 181.7 416 223.2 416 272l0 24.6c-19.1 11.1-32 31.7-32 55.4l0 128zM528 240c-17.7 0-32 14.3-32 32l0 48 64 0 0-48c0-17.7-14.3-32-32-32zm-80 32c0-44.2 35.8-80 80-80s80 35.8 80 80l0 48c17.7 0 32 14.3 32 32l0 128c0 17.7-14.3 32-32 32l-160 0c-17.7 0-32-14.3-32-32l0-128c0-17.7 14.3-32 32-32l0-48z"/></svg></fa-icon><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10005<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->DRIFTWOOD<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->SCOTTO PAPPA MARIE G &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->157<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $820,000 </td><td _ngcontent-ng-c3771903909>10/13/26</td><td _ngcontent-ng-c3771903909> $820,000 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><fa-icon _ngcontent-ng-c3771903909 class="ng-fa-icon" ngh="0"><svg role="img" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="house-lock" class="svg-inline--fa fa-house-lock" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path fill="currentColor" d="M384 480c0 11.7 3.1 22.6 8.6 32l-.6 0c-22.1 0-40-17.9-40-40l0-24 0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32l0 64 0 24c0 22.1-17.9 40-40 40l-24 0-31.9 0c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2l-16 0c-22.1 0-40-17.9-40-40l0-112c0-.9 0-1.9 .1-2.8l0-69.7-32 0c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L490.7 166.3C447.2 181.7 416 223.2 416 272l0 24.6c-19.1 11.1-32 31.7-32 55.4l0 128zM528 240c-17.7 0-32 14.3-32 32l0 48 64 0 0-48c0-17.7-14.3-32-32-32zm-80 32c0-44.2 35.8-80 80-80s80 35.8 80 80l0 48c17.7 0 32 14.3 32 32l0 128c0 17.7-14.3 32-32 32l-160 0c-17.7 0-32-14.3-32-32l0-128c0-17.7 14.3-32 32-32l0-48z"/></svg></fa-icon><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10005<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->SEAGRASS<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->DESHPANDE VILAS K &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->374<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $1,010,000 </td><td _ngcontent-ng-c3771903909>5/16/25</td><td _ngcontent-ng-c3771903909> $1,010,000 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10006<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->REGENCY<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->MICHAEL L KOVENS LLC<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->154<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $906,000 </td><td _ngcontent-ng-c3771903909>4/16/24</td><td _ngcontent-ng-c3771903909> $933,820 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10006<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->TIMBER CREEK<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->MCLAUGHLIN CHARLOTTE &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->303<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $1,018,464 </td><td _ngcontent-ng-c3771903909>1/19/24</td><td _ngcontent-ng-c3771903909> $1,018,464 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10007<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->REGENCY<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->DORO JEAN M<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->27<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $1,005,529 </td><td _ngcontent-ng-c3771903909>4/15/24</td><td _ngcontent-ng-c3771903909> $1,005,529 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><fa-icon _ngcontent-ng-c3771903909 class="ng-fa-icon" ngh="0"><svg role="img" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="house-lock" class="svg-inline--fa fa-house-lock" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path fill="currentColor" d="M384 480c0 11.7 3.1 22.6 8.6 32l-.6 0c-22.1 0-40-17.9-40-40l0-24 0-64c0-17.7-14.3-32-32-32l-64 0c-17.7 0-32 14.3-32 32l0 64 0 24c0 22.1-17.9 40-40 40l-24 0-31.9 0c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2l-16 0c-22.1 0-40-17.9-40-40l0-112c0-.9 0-1.9 .1-2.8l0-69.7-32 0c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L490.7 166.3C447.2 181.7 416 223.2 416 272l0 24.6c-19.1 11.1-32 31.7-32 55.4l0 128zM528 240c-17.7 0-32 14.3-32 32l0 48 64 0 0-48c0-17.7-14.3-32-32-32zm-80 32c0-44.2 35.8-80 80-80s80 35.8 80 80l0 48c17.7 0 32 14.3 32 32l0 128c0 17.7-14.3 32-32 32l-160 0c-17.7 0-32-14.3-32-32l0-128c0-17.7 14.3-32 32-32l0-48z"/></svg></fa-icon><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10009<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->DRIFTWOOD<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->BENAVIDES AIDA M<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->158<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $750,000 </td><td _ngcontent-ng-c3771903909>8/21/25</td><td _ngcontent-ng-c3771903909> $750,000 </td></tr><tr _ngcontent-ng-c3771903909><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><!----></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->10009<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><button _ngcontent-ng-c3771903909 class="papa-button" jsaction="click:;"><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->SEAGRASS<!----><!----><!----></ngb-highlight></button></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->REIN DAVID &amp;<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909><ngb-highlight _ngcontent-ng-c3771903909 ngh="1"><!---->373<!----><!----><!----></ngb-highlight></td><td _ngcontent-ng-c3771903909> $967,742 </td><td _ngcontent-ng-c3771903909>8/14/24</td><td _ngcontent-ng-c3771903909> $967,742 </td></tr><!----><!----></tbody></table><div _ngcontent-ng-c3771903909 class="d-flex justify-content-between p-2"><ngb-pagination _ngcontent-ng-c3771903909 role="navigation" ngskiphydration><!----><!----><!----><!----><!----><!----><!----><ul class="pagination"><!----><li class="page-item disabled"><a aria-label="Previous" href class="page-link" tabindex="-1" aria-disabled="true"><span aria-hidden="true">«</span><!----></a></li><!----><li class="page-item active" aria-current="page"><!----><a href class="page-link">1<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">2<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">3<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">4<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">5<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">6<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">7<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">8<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">9<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">10<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">11<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">12<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">13<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">14<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">15<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">16<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">17<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">18<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">19<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">20<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">21<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">22<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">23<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">24<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">25<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">26<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">27<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">28<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">29<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">30<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">31<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">32<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">33<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">34<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">35<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">36<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">37<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">38<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">39<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">40<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">41<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">42<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">43<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">44<!----></a><!----></li><li class="page-item"><!----><a href class="page-link">45<!----></a><!----></li><!----><!----><li class="page-item"><a aria-label="Next" href class="page-link"><span aria-hidden="true">»</span><!----></a></li><!----><!----></ul></ngb-pagination><select _ngcontent-ng-c3771903909 name="pageSize" class="form-select ng-untouched ng-pristine ng-valid" style="width: auto;" jsaction="change:;blur:;"><option _ngcontent-ng-c3771903909 value="0: 2">2 items per page</option><option _ngcontent-ng-c3771903909 value="1: 4">4 items per page</option><option _ngcontent-ng-c3771903909 value="2: 6">6 items per page</option></select></div></form></app-house-component><app-links-component _nghost-ng-c141040781 ngh="0"><div _ngcontent-ng-c141040781 class="link-bar"><a _ngcontent-ng-c141040781 href="https://regencyatavenirhoa.com" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/regency.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&amp;directionType=Initial&amp;searchNameOrder=REGENCYATAVENIRNEIGHBORHOODASS%20N190000075561&amp;aggregateId=domnp-n19000007556-36c87ef7-3ddc-4497-afb3-3f7f5d8065a8&amp;searchTerm=REGENCY%20AT%20AVENIR%20NEIGHBORHOOD%20ASSOCIATION%2C%20INC.&amp;listNameOrder=REGENCYATAVENIRNEIGHBORHOODASS%20N190000075561" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/sb.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://appsgp.mypalmbeachclerk.com/eCaseView/search.aspx" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/court.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://palmbeachgardensfl-energovweb.tylerhost.net/apps/SelfService#/search" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/city.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="https://regencyatavenir.com" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/toll.png" width="30" height="30"></a><a _ngcontent-ng-c141040781 href="../../assets/images/site.png" target="_blank"><img _ngcontent-ng-c141040781 src="../../assets/images/sitethumb.png" width="30" height="30"></a></div></app-links-component></app-root>
+<script src="polyfills-2UIMN3KP.js" type="module"></script><script src="main-3RVKPGEX.js" type="module"></script>
+
+<script id="ng-state" type="application/json">{"__nghData__":[{},{"t":{"1":"t5"},"c":{"1":[{"i":"t5","r":4,"t":{"0":"t6","1":"t7"},"c":{"0":[],"1":[{"i":"t7","r":2,"e":{"0":1}}]}}]}},{"t":{"21":"t0","45":"t1","46":"t8"},"c":{"21":[],"45":[{"i":"t1","r":1,"t":{"2":"t2","4":"t3","6":"t4"},"c":{"2":[],"4":[],"6":[]},"x":3},{"i":"t1","r":1,"t":{"2":"t2","4":"t3","6":"t4"},"c":{"2":[],"4":[{"i":"t3","r":1}],"6":[]},"x":2},{"i":"t1","r":1,"t":{"2":"t2","4":"t3","6":"t4"},"c":{"2":[],"4":[],"6":[]},"x":3},{"i":"t1","r":1,"t":{"2":"t2","4":"t3","6":"t4"},"c":{"2":[],"4":[{"i":"t3","r":1}],"6":[]}},{"i":"t1","r":1,"t":{"2":"t2","4":"t3","6":"t4"},"c":{"2":[],"4":[],"6":[]}}],"46":[]}}]}</script></body></html>

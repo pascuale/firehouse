@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "site": "regencyatavenir-60048",
+    "public": "public/browser",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
