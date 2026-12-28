@@ -36,6 +36,7 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
    - use the final sale amount shown in the sold listing or price history,
    - use the matching sold-date value shown in the sold listing or price history,
    - if the final sale amount or sold date is unavailable or differs from the exact house, leave the corresponding existing value unchanged.
+   - extract the sold price and sold date from the same exact-listing verification pass; do not pair a result from a different house or a different sale event.
 8. Leave unmatched, unverified, rental, and off-market records unchanged.
 9. Process active listings and sold listings as separate passes. Do not copy active-listing prices into sold records or sold prices into active records.
 10. For a known sold address and sale amount supplied directly by the user, verify it against the exact Zillow listing before editing.
@@ -48,8 +49,16 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
 - Update `salePrice` and `saleDate` for verified Zillow sold records.
 - Do not replace `originalSalePrice`.
 - Format `saleDate` in the existing house-array format, for example `4/11/24`.
+- Search first for the exact Zillow address URL or listing redirect, then verify the displayed address and `Sold` status.
+- Read the exact sale-date and sale-price pair from Zillow's sold-listing summary or matching price-history row.
+- If Zillow supplies a complete exact date such as `12/24/26`, update `saleDate` to that value; do not infer it from relative text.
+- If Zillow supplies only a relative label such as "sold 1 week ago", leave `saleDate` unchanged unless the exact date is shown elsewhere on the verified listing or price history.
+- If a returned listing page is blocked or rate-limited, leave both fields unchanged rather than substituting county, estimate, or unrelated MLS data.
 - Preserve county sale prices for rows that have no verified Zillow sold result.
 - Do not update a sale date unless Zillow exposes the matching date in the listing or price history.
+- Treat relative text such as "sold 1 week ago", "sold 2 days ago", or "sold yesterday" as an incomplete date, not a verified calendar date.
+- Do not calculate an exact sale date from relative Zillow text alone. Leave `saleDate` unchanged unless an exact date is shown in the listing or matching price history.
+- If a user supplies an exact sale date, use it only after the exact address and sold status are verified.
 - If a listing is rate-limited or unavailable, leave both the price and date unchanged and continue only with addresses that can be verified independently.
 
 ## Validation

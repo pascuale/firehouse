@@ -747,7 +747,7 @@ export const Houses: House[] = [
     houseId: '141',
     parcelNumber: '52-41-42-10-01-000-0330',
     salePrice: '925000',
-    saleDate: '9/19/23',
+    saleDate: '12/24/26',
     originalSalePrice: '986497',
     ownerName: 'ADAMS DEBORAH D &',
     streetNumber: '10033',
