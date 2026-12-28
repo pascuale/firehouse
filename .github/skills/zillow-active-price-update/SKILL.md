@@ -20,7 +20,7 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
 
 1. Read the current status markers and addresses in `src/app/service/house-service.ts`.
 2. Find the matching record in `src/app/data/houses.ts` by exact `streetNumber` and `streetName`.
-3. Search Zillow for the complete address and the exact house listing.
+3. Search Zillow for the complete address and the exact house listing. Use Zillow's exact redirect result only after confirming the displayed street number and street name.
 4. Accept the Zillow listing price only when:
    - the address exactly matches,
    - the listing is in Palm Beach Gardens, FL 33412,
@@ -38,6 +38,7 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
    - if the final sale amount or sold date is unavailable or differs from the exact house, leave the corresponding existing value unchanged.
 8. Leave unmatched, unverified, rental, and off-market records unchanged.
 9. Process active listings and sold listings as separate passes. Do not copy active-listing prices into sold records or sold prices into active records.
+10. For a known sold address and sale amount supplied directly by the user, verify it against the exact Zillow listing before editing.
 
 ## Sold Listing Rules
 
@@ -48,11 +49,15 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
 - Do not replace `originalSalePrice`.
 - Format `saleDate` in the existing house-array format, for example `4/11/24`.
 - Preserve county sale prices for rows that have no verified Zillow sold result.
+- Do not update a sale date unless Zillow exposes the matching date in the listing or price history.
+- If a listing is rate-limited or unavailable, leave both the price and date unchanged and continue only with addresses that can be verified independently.
 
 ## Validation
 
 - Confirm the address, community, ZIP code, listing status, and property type.
 - Search the house array for the exact street number and name before editing.
 - Run `npm run build`.
-- Confirm `git diff --stat` shows only `src/app/data/houses.ts`.
-- Do not add or modify build artifacts or `.gitignore`.
+- Restore generated changes under `public/` after the build.
+- Remove only build outputs created during validation that are not tracked by Git.
+- Confirm the final source diff is limited to `src/app/data/houses.ts` for a data-update-only task.
+- Do not edit or remove `.gitignore`.
