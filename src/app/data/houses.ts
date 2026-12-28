@@ -692,7 +692,7 @@ export const Houses: House[] = [
   {
     houseId: '139',
     parcelNumber: '52-41-42-10-01-000-4330',
-    salePrice: '1034257',
+    salePrice: '995000',
     saleDate: '9/19/24',
     originalSalePrice: '1034257',
     ownerName: 'KOCH BONNIE &',
@@ -3115,7 +3115,7 @@ export const Houses: House[] = [
   {
     houseId: '315',
     parcelNumber: '52-41-42-10-01-000-1240',
-    salePrice: 'NULL',
+    salePrice: '845000',
     saleDate: 'NULL',
     originalSalePrice: 'NULL',
     ownerName: 'TOLL SOUTHEAST INC',
@@ -3241,7 +3241,7 @@ export const Houses: House[] = [
   {
     houseId: '310',
     parcelNumber: '52-41-42-10-01-000-0590',
-    salePrice: 'NULL',
+    salePrice: '899000',
     saleDate: 'NULL',
     originalSalePrice: 'NULL',
     ownerName: 'TOLL SOUTHEAST INC',
@@ -4324,7 +4324,7 @@ export const Houses: House[] = [
   {
     houseId: '333',
     parcelNumber: '52-41-42-10-01-000-1300',
-    salePrice: '960353',
+    salePrice: '1200000',
     saleDate: '5/21/26',
     originalSalePrice: '960353',
     ownerName: 'GOMBESKI GRACE S &',
@@ -4883,7 +4883,7 @@ export const Houses: House[] = [
   {
     houseId: '425',
     parcelNumber: '52-41-42-10-01-000-0860',
-    salePrice: '1096830',
+    salePrice: '1249000',
     saleDate: '6/26/25',
     originalSalePrice: '1096830',
     ownerName: 'KAMINS BRUCE L &',
@@ -6273,7 +6273,7 @@ export const Houses: House[] = [
   {
     houseId: '4',
     parcelNumber: '52-41-42-10-01-000-0020',
-    salePrice: '812656',
+    salePrice: '985000',
     saleDate: '2/27/23',
     originalSalePrice: '812656',
     ownerName: 'DING BAOYU &',
@@ -6763,7 +6763,7 @@ export const Houses: House[] = [
   {
     houseId: '31',
     parcelNumber: '52-41-42-10-01-000-2150',
-    salePrice: '761844',
+    salePrice: '965000',
     saleDate: '11/8/22',
     originalSalePrice: '761844',
     ownerName:
@@ -7308,7 +7308,7 @@ export const Houses: House[] = [
   {
     houseId: '62',
     parcelNumber: '52-41-42-10-01-000-4050',
-    salePrice: '999783',
+    salePrice: '1280000',
     saleDate: '6/27/23',
     originalSalePrice: '999783',
     ownerName: 'ROMANO KENNETH T &',
@@ -8104,7 +8104,7 @@ export const Houses: House[] = [
   {
     houseId: '1489',
     parcelNumber: '52-41-42-10-01-000-2730',
-    salePrice: 'NULL',
+    salePrice: '1089146',
     saleDate: 'NULL',
     originalSalePrice: 'NULL',
     ownerName: 'TOLL SOUTHEAST INC',

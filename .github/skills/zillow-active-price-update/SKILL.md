@@ -1,0 +1,58 @@
+---
+name: zillow-active-price-update
+description: Update active and sold house sale prices in src/app/data/houses.ts from Zillow listings for the Regency at Avenir streets in Palm Beach Gardens, Florida 33412.
+---
+
+# Zillow Active and Sold Listing Price Update
+
+Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` need to be refreshed.
+
+## Scope
+
+- Search only Palm Beach Gardens, Florida 33412.
+- Use only houses on Regency Way, Timber Creek Way, Riverstone Way, Hammock Way, Driftwood Way, Arbordale Way, and Seagrass Way.
+- Include only listings that Zillow identifies as for sale or sold.
+- Exclude rentals, foreclosures, land parcels, new-construction plans, estimate-only pages, and off-market listings.
+- Edit only `src/app/data/houses.ts`.
+- Do not change `zpid`, status flags, house records, or service/component code.
+
+## Workflow
+
+1. Read the current status markers and addresses in `src/app/service/house-service.ts`.
+2. Find the matching record in `src/app/data/houses.ts` by exact `streetNumber` and `streetName`.
+3. Search Zillow for the complete address and the exact house listing.
+4. Accept the Zillow listing price only when:
+   - the address exactly matches,
+   - the listing is in Palm Beach Gardens, FL 33412,
+   - Zillow currently marks it for sale or sold, and
+   - the result is a house rather than a rental or land listing.
+5. Update `salePrice` to a numeric string without commas or dollar signs, for example `985000`.
+6. For a currently for-sale listing, preserve or update only the `salePrice` field.
+7. For a sold listing:
+   - verify Zillow shows the exact address with `Sold` status,
+   - prefer the Zillow final sale price,
+   - prefer the Zillow recorded sold date,
+   - do not use Zestimate, rent Zestimate, county-assessed value, or current estimated value,
+   - use the final sale amount shown in the sold listing or price history,
+   - use the matching sold-date value shown in the sold listing or price history,
+   - if the final sale amount or sold date is unavailable or differs from the exact house, leave the corresponding existing value unchanged.
+8. Leave unmatched, unverified, rental, and off-market records unchanged.
+9. Process active listings and sold listings as separate passes. Do not copy active-listing prices into sold records or sold prices into active records.
+
+## Sold Listing Rules
+
+- The address must match an exact sold record in `src/app/data/houses.ts`.
+- Zillow may show an adjacent or wrong house after an address redirect. Confirm the street number and street name on the Zillow result.
+- `isSold === '1'` in `house-service.ts` identifies the app's sold set.
+- Update `salePrice` and `saleDate` for verified Zillow sold records.
+- Do not replace `originalSalePrice`.
+- Format `saleDate` in the existing house-array format, for example `4/11/24`.
+- Preserve county sale prices for rows that have no verified Zillow sold result.
+
+## Validation
+
+- Confirm the address, community, ZIP code, listing status, and property type.
+- Search the house array for the exact street number and name before editing.
+- Run `npm run build`.
+- Confirm `git diff --stat` shows only `src/app/data/houses.ts`.
+- Do not add or modify build artifacts or `.gitignore`.
