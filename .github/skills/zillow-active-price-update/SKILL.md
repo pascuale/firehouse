@@ -51,6 +51,9 @@ Use this skill when Zillow for-sale or sold prices in `src/app/data/houses.ts` n
 - Format `saleDate` in the existing house-array format, for example `4/11/24`.
 - Search first for the exact Zillow address URL or listing redirect, then verify the displayed address and `Sold` status.
 - Read the exact sale-date and sale-price pair from Zillow's sold-listing summary or matching price-history row.
+- Confirm an exact sold date by matching the displayed `Sold` event or price-history row to the exact address and final sale amount. A visible date or "sold" label elsewhere on the page is not sufficient if it belongs to a different event or address.
+- If the exact page does not expose the date in rendered text, inspect Zillow's accessible page data or listing payload for the matching sale event. Do not infer the date from relative text or unrelated estimate data.
+- When a user provides a candidate date, verify it against that exact sale event before updating `saleDate`.
 - If Zillow supplies a complete exact date such as `12/24/26`, update `saleDate` to that value; do not infer it from relative text.
 - If Zillow supplies only a relative label such as "sold 1 week ago", leave `saleDate` unchanged unless the exact date is shown elsewhere on the verified listing or price history.
 - If a returned listing page is blocked or rate-limited, leave both fields unchanged rather than substituting county, estimate, or unrelated MLS data.

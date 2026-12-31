@@ -148,7 +148,7 @@ export const Houses: House[] = [
   {
     houseId: '295',
     parcelNumber: '52-41-42-10-01-000-1580',
-    salePrice: '750000',
+    salePrice: '742000',
     saleDate: '8/21/25',
     originalSalePrice: '750000',
     ownerName: 'BENAVIDES AIDA M',
@@ -6020,8 +6020,8 @@ export const Houses: House[] = [
   {
     houseId: '249',
     parcelNumber: '52-41-42-10-01-000-1980',
-    salePrice: '634891',
-    saleDate: '11/3/22',
+    salePrice: '860000',
+    saleDate: '12/29/26',
     originalSalePrice: '634891',
     ownerName: 'GROSSO PEGGY J TRUST',
     streetNumber: '12424',
