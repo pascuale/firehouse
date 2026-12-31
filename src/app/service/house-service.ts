@@ -151,8 +151,6 @@ export class houseService {
   private _search(): Observable<SearchResult> {
     const houses = new Array<House>();
     Houses.forEach((x) => {
-      this.setForSale(x, '12424', 'Hammock', '1614', true);
-
       this.setForSale(x, '9901', 'Regency', '1443', true);
       //this.setForSale(x, '9921', 'Regency', '3289', true);
       this.setForSale(x, '9940', 'Regency', '2091', true);
@@ -224,6 +222,8 @@ export class houseService {
       this.setForSale(x, '10109', 'DRIFTWOOD', '2211', false, false, true);
       this.setForSale(x, '10118', 'Driftwood', '1467', false, false, true);
       this.setForSale(x, '10151', 'DRIFTWOOD', '2535', false, false, true);
+
+      this.setForSale(x, '12424', 'Hammock', '1614', false, false, true);
 
       this.setForSale(x, '9941', 'Regency', '1450', false, false, true);
       this.setForSale(x, '9854', 'Regency', '3128', false, false, true); // 48
